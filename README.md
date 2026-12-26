@@ -51,6 +51,12 @@ Zero-dependency Cloudflare Worker implementing the Stremio Addon HTTP protocol (
 97D ships a built-in custom Cardigann definition generator for **Prowlarr**, which syncs directly to **Whisparr** (and qBittorrent / Transmission / Deluge):
 
 1. Open [https://97d.org/help#feeds](https://97d.org/help#feeds) and expand **Automation**.
-2. Copy the generated Prowlarr YAML and save it to your Prowlarr config directory as:
-   ```text
-   Definitions/Custom/97d.yml
+2. Copy the generated Prowlarr YAML and save it to your Prowlarr config directory as `Definitions/Custom/97d.yml`.
+3. Restart Prowlarr → **Indexers** → **Add Indexer** → search **97D** → save.
+4. In Prowlarr → **Settings** → **Apps** → add your **Whisparr** instance (Full Sync) so Whisparr automatically searches 97D via Torznab.
+
+---
+
+## License
+
+[GPL-3.0-or-later](LICENSE)
