@@ -20,6 +20,7 @@ Automatically detects release codes on **JAVDb, JAVBus (and mirrors), JAVLibrary
 1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
 2. Click the raw script link to install directly:
    **[Install 97d-magnet-finder.user.js](https://raw.githubusercontent.com/97Dhub/97d-tools/main/userscript/97d-magnet-finder.user.js)**
+   **SleazyFork Mirror**: [97D 磁力与中文字幕助手 (SleazyFork #613038)](https://sleazyfork.org/zh-CN/scripts/613038)   
 
 ### Highlights
 - Supports standard JAV codes (`START-686`, `SDAM-189`, `259LUXU-1234`, `T28-654`), `FC2-PPV`, `HEYZO`, `1Pondo`, and DMM/FANZA `cid` auto-conversion
@@ -44,7 +45,17 @@ Zero-dependency Cloudflare Worker implementing the Stremio Addon HTTP protocol (
 - **97D Chinese Subs** (browse + search)
 
 ---
+---
 
+## 3. Prowlarr & Whisparr Integration (NAS / *arr Automation)
+
+97D ships a built-in custom Cardigann definition generator for **Prowlarr**, which syncs directly to **Whisparr** (and qBittorrent / Transmission / Deluge):
+
+1. Open [https://97d.org/help#feeds](https://97d.org/help?utm_source=github&utm_medium=readme&utm_campaign=97d_tools#feeds) and expand **Automation**.
+2. Copy the generated Prowlarr YAML and save it to your Prowlarr config directory as:
+   ```text
+   Definitions/Custom/97d.yml
+   
 ## License
 
 [GPL-3.0-or-later](LICENSE)
