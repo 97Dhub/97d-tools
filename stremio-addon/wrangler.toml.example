@@ -1,0 +1,6 @@
+name = "stremio-97d"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+
+[vars]
+SITE_ORIGIN = "https://97d.org"
